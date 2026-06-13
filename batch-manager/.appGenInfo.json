@@ -1,0 +1,28 @@
+{
+  "generationParameters": {
+    "generationDate": "Sat Jun 13 2026 01:36:20 GMT+0200 (Central European Summer Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "https://m02p.ucc.cloud/sap/opu/odata/sap/ZSD_003_BATCH_SRV",
+    "appName": "batch-manager",
+    "appTitle": "Batch Manager",
+    "appDescription": "Noir Roaster Batch Manager",
+    "appNamespace": "",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.120.23",
+    "enableEslint": true,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.22.0",
+    "template": "List Report Page V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "BatchSet"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
